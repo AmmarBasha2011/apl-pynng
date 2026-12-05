@@ -1,0 +1,20 @@
+{
+  "name": "pynng",
+  "package": "pynng",
+  "version": "1.0.0",
+  "title": "مكتبة pynng — مكتبة pynng للغة APL للغة APL",
+  "description": "مكتبة pynng للغة APL. كلمات عربية للغة APL تلف حزمة pynng.",
+  "entry": "pynng_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pynng"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pynng"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pynng"
+}
