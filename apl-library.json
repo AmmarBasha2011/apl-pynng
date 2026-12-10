@@ -3,7 +3,7 @@
  "package": "pynng",
  "version": "1.0.0",
  "title": "مكتبة pynng للغة APL",
- "description": "مكتبة pynng للغة APL. كلمات عربية للغة APL تلف حزمة pynng.",
+ "description": "بناء شبكات رسائل بسيطة بأسماء عربية: المقابس والاتصال والتشفير.",
  "entry": "pynng_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
